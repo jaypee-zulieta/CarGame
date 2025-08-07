@@ -1,0 +1,9 @@
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\bin\Debug\CarGame.exe.config
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\bin\Debug\CarGame.exe
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\bin\Debug\CarGame.pdb
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\obj\Debug\CarGame.csprojResolveAssemblyReference.cache
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\obj\Debug\CarGame.Form1.resources
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\obj\Debug\CarGame.Properties.Resources.resources
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\obj\Debug\CarGame.csproj.GenerateResource.Cache
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\obj\Debug\CarGame.exe
+c:\users\b-2\documents\visual studio 2013\Projects\CarGame\CarGame\obj\Debug\CarGame.pdb
